@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evara - Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+
+  <div class="top-bar">
+
+    <div class="topbar__left">
+      <span>📞 (+01) - 2345 - 6789</span>
+      <span> 📍Bangalore</span>
+    </div>
+
+    <div class="topbar__center">
+      <p>Super Values Deals — Save more with coupons & up to 20% off</p>
+    </div>
+
+    <div class="topbar__right">
+      <a href="login-signup.html">Log in / Sign Up</a>
+    </div>
+
+  </div>
+  
+  
+  <!-- Header -->
+
+  <header class="header_section">
+
+      <div class="header__logo">
+        <img src="assests/img/logo.svg"  alt="website-logo" >
+      </div>
+
+      <div class="header__search">
+
+        <input type="text" placeholder="Search For Items..." class="search_input">
+        <button class="search_btn"><img src="assests/img/search.png" alt='search-icon'></button>
+
+
+      </div>
+
+      <div class="header__icons">
+        <a href="wishlist.html" class="icon__link">
+          <img src="assests/img/icon-heart.svg" alt="wishlist">
+          <span class="badge">3</span>
+        </a>
+        <a href="cart.html" class="icon__link">
+          <img src="assests/img/icon-cart.svg" alt="cart">
+          <span class="badge">3</span>
+        </a>
+      </div>
+
+
+  </header>
+
+<!-- Nav Bar -->
+
+
+  <nav class="nav_links">
+        <div class="nav_container">
+          <button class="burger_btn">&#9776;</button>
+          <ul class="nav_lists">
+            <li class="nav_items"><a href="index.html">Home</a></li>
+            <li class="nav_items"><a href="shop.html">Shop</a></li>
+            <li class="nav_items"><a href="account.html">My Account</a></li>
+            <li class="nav_items"><a href="compare.html">Compare</a></li>
+            <li class="nav_items"><a href="login-signup.html">Login</a></li>
+          </ul>
+
+        </div>
+
+      </nav>
+
+
+<!-- Overlay -->
+<div class="overlay"></div>
+
+
+<!-- Nav side bar -->
+
+  <nav class="nav_sidebar">
+
+    <div class="nav_header">
+
+      <img src="assests/img/logo.svg" class="nav_sidebar_img" style="width:100px">
+      <button class="nav_close">&#x2715;</button>
+    </div>
+
+
+    <div class="sidebar__search">
+          <input type="text" placeholder="Search For Items..." class="sidebar_search_input">
+          <button class="sidebar_search_btn"><img src="assests/img/search.png" alt='search-icon'></button>
+    </div>
+
+
+    <div class="nav_sidebar_link">
+
+        <ul class="nav_sidebar_lists">
+          <li class="nav_sidebar_items"><a href="index.html" class="nav__active">Home</a></li>
+          <li class="nav_sidebar_items"><a href="shop.html">Shop</a></li>
+          <li class="nav_sidebar_items"><a href="account.html">My Account</a></li>
+          <li class="nav_sidebar_items"><a href="compare.html">Compare</a></li>
+          <li class="nav_sidebar_items"><a href="login-signup.html">Login</a></li>
+        </ul>
+    </div>
+    
+      
+
+    </div>
+    
+  </nav>
+
+<section class="cart_page">
+
+  <div class="cart_items">
+    <table class="cart_table">
+
+      <thead>
+        <tr>
+          <th class="head_data">Image</th>
+          <th class="head_data">Name</th>
+          <th class="head_data">Price</th>
+          <th class="head_data">Quantity</th>
+          <th class="head_data">Subtotal</th>
+          <th class="head_data">Remove</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td><img class="body_img" src="assests/img/product-1-1.jpg"></td>
+          <td>
+            <p class="body_name">Colorful Pattern Shirt</p>
+            <p class="body_desc">Size: M | Color: Cream</p>
+          </td>
+          <td><p class="body_price">₹238.70</p></td>
+          <td><input class="body_quantity" type="number" value="1" min="1"></td>
+          <td><p class="body_subtotal">₹238.70</p></td>
+          <td>
+            <button class="delete_btn">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+
+        <tr>
+          <td><img class="body_img" src="assests/img/product-11-1.jpg"></td>
+          <td>
+            <p class="body_name">Floral Printed Linen Pants</p>
+            <p class="body_desc">Size: L | Color: Beige</p>
+          </td>
+          <td><p class="body_price">₹500.00</p></td>
+          <td><input class="body_quantity" type="number" value="1" min="1"></td>
+          <td><p class="body_subtotal">₹500.00</p></td>
+          <td>
+            <button class="delete_btn">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+
+        <tr>
+          <td><img class="body_img" src="assests/img/product-7-1.jpg"></td>
+          <td>
+            <p class="body_name">Loose Fit Printed Top</p>
+            <p class="body_desc">Size: XL | Color: Lavender</p>
+          </td>
+          <td><p class="body_price">₹169.99</p></td>
+          <td><input class="body_quantity" type="number" value="1" min="1"></td>
+          <td><p class="body_subtotal">₹169.99</p></td>
+          <td>
+            <button class="delete_btn">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+
+  <div class="cart_update_btn">
+      <a href="cart.html" class="update_cart">Update Cart</a>
+      <a href="shop.html" class="continue_shopping">Continue Shopping</a>
+  </div>
+
+  <div class="cart_summary_section">
+    <table class="order_summary">
+
+      <thead>
+        <caption>Cart Summary</caption>
+      </thead>
+
+      <tbody class="cart_total">
+        <tr>
+          <td>Cart Subtotal</td>
+          <td><p class="total_amount">123</p></td>
+        </tr>
+
+        <tr>
+          <td>Shipping</td>
+          <td><p class="shipping_amount">₹99</p></td>
+        </tr>
+
+        <tr>
+          <td>Total</td>
+          <td><p class="final_amount">100</p></td>
+        </tr>
+
+      </tbody>
+
+
+
+    </table>
+  </div>
+
+
+  <div class="checkout_btn">
+    <button class="btn checkout">Proceed to checkout</button>
+  </div>
+
+
+
+
+
+
+</section>
+
+
+<!-- Newsletter section -->
+
+
+<section class="newsletter_section">
+
+  <div class="news_left">
+    <img class="msg" src="assests/img/icon-email.svg" style="width:40px;">
+    <p class="msg_sign">Sign in to Newsletter</p>
+  </div>
+
+  <div class="news_center">
+
+    <p class="news_offer">...and receive $25 coupon for first shopping.</p>
+  </div>
+
+  <div class="news_right">
+    <input class="email_ip" type="email" placeholder="Enter your email">
+    <button class="subscribe">Subscribe</button>
+  </div>
+</section>
+
+<!-- Footer -->
+
+
+<footer>
+  <div class="footer">
+    <div class="footer__contact">
+        <div class="fc_logo">
+            <img src="assests/img/logo.svg" style="width:90px">
+        </div>
+
+        <div class="fc_contact">
+          <h3 class="info-name">Contact</h3>
+          <p class="info"><strong>Address: </strong> 123 Baker Street, Bangalore</p>
+          <p class="info"><strong>Phone: </strong>  +91 9876543210</p>
+          <p class="info"><strong>Hours: </strong> 10:00-20:00,Mon-Sat</p>
+
+        </div>
+
+        <div class="social_media_icons">
+          <h4 class="info-name">Follow Me</h4>
+          <div class="icons">
+              <a href=""><img src="assests/img/icon-facebook.svg" style="width:25px;"></a>
+              <a href=""><img src="assests/img/icon-instagram.svg" style="width:25px"></a>
+              <a href=""><img src="assests/img/icon-twitter.svg" style="width:25px"></a>
+              <a href=""><img src="assests/img/icon-youtube.svg" style="width:25px"></a>
+          </div>
+        </div>
+
+    </div>
+
+    <div class="footer__address">
+      <h3 class="footer_header">Address</h3>
+      <ul class="fa_list">
+        <li class="fa_items"><a href="">About Us</a></li>
+        <li class="fa_items"><a href="">Delivery Information</a></li>
+        <li class="fa_items"><a href="">Privacy Policy</a></li>
+        <li class="fa_items"><a href="">Terms & Conditions</a></li>
+        <li class="fa_items"><a href="">Contact Us</a></li>
+        <li class="fa_items"><a href="">Support Center</a></li>
+
+
+      </ul>
+
+    </div>
+
+    <div class="footer__account">
+
+      <h3 class="footer_header">My Account</h3>
+      <ul class="fa_list">
+        <li class="fa_items"><a href="">Sign In</a></li>
+        <li class="fa_items"><a href="">View Cart</a></li>
+        <li class="fa_items"><a href="">My Wishlist</a></li>
+        <li class="fa_items"><a href="">Track My Order</a></li>
+        <li class="fa_items"><a href="">Help</a></li>
+        <li class="fa_items"><a href="">Order</a></li>
+        
+      </ul>
+
+    </div>
+
+    <div class="footer__payment">
+
+      <h3 class="footer_header">Secured Payed Gateways</h3>
+      <img src="assests/img/payment-method.png">
+
+    </div>
+
+  </div>
+
+  <div class="footer-rights">
+    <h4 class="footer-text">
+      &copy;2026
+      <span class="footer-name">Evara.</span>
+      All rights reserved
+    </h4>
+  </div>
+
+  </h4>
+</footer>
+
+
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
